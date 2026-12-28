@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SHAH SENTRO AUTO SPA</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: white;
+    }
+
+    header {
+      background: #151515;
+      padding: 25px 15px;
+      text-align: center;
+      border-bottom: 3px solid #e50914;
+    }
+
+    header h1 {
+      color: #ff2435;
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      color: #ccc;
+      margin-top: 10px;
+    }
+
+    nav {
+      background: #1c1c1c;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff2435;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+      background: linear-gradient(
+        135deg,
+        #240000,
+        #111111,
+        #300000
+      );
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .hero span {
+      color: #ff2435;
+    }
+
+    .hero p {
+      color: #ccc;
+      font-size: 17px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 35px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #ff2435;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+      );
+      gap: 20px;
+    }
+
+    .card {
+      background: #1b1b1b;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #333;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #ff2435;
+    }
+
+    .card h3 {
+      color: #ff2435;
+    }
+
+    .card p {
+      color: #bbb;
+    }
+
+    .price {
+      font-size: 23px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .booking-box {
+      background: #1b1b1b;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 650px;
+      margin: auto;
+      border: 1px solid #333;
+    }
+
+    label {
+      display: block;
+      margin-top: 18px;
+      margin-bottom: 7px;
+      font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 13px;
+      border-radius: 8px;
+      border: 1px solid #555;
+      background: #111;
+      color: white;
+      font-size: 15px;
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid #ff2435;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      margin-top: 25px;
+      border: none;
+      border-radius: 9px;
+      background: #e50914;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #ff3040;
+    }
+
+    .note {
+      color: #aaa;
+      font-size: 13px;
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    footer {
+      background: #151515;
+      padding: 25px;
+      text-align: center;
+      color: #aaa;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 23px;
+      }
+
+      .hero h2 {
+        font-size: 28px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px;
+      }
+
+      .booking-box {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>🏎️ SHAH SENTRO AUTO SPA</h1>
+    <p>Car Wash | Polish | Detailing | Coating</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#services">SERVICES</a>
+    <a href="#booking">BOOK NOW</a>
+  </nav>
+
+  <!-- HOMEPAGE -->
+  <section class="hero" id="home">
+    <h2>
+      YOUR CAR DESERVES
+      <span>THE BEST</span>
+    </h2>
+
+    <p>
+      Premium Car Wash & Detailing Services
+    </p>
+
+    <a href="#booking" class="btn"
+       style="max-width:250px;margin:25px auto;">
+      BOOK YOUR SLOT 🔥
+    </a>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="container" id="services">
+
+    <h2 class="section-title">
+      OUR SERVICES
+    </h2>
+
+    <div class="services">
+
+      <div class="card">
+        <h3>🚗 Basic Wash</h3>
+        <p>Exterior wash & drying</p>
+        <div class="price">From RM20</div>
+      </div>
+
+      <div class="card">
+        <h3>🧼 Wash + Vacuum</h3>
+        <p>Exterior wash & interior vacuum</p>
+        <div class="price">From RM35</div>
+      </div>
+
+      <div class="card">
+        <h3>✨ Wash + Wax</h3>
+        <p>Wash & paint shine protection</p>
+        <div class="price">From RM70</div>
+      </div>
+
+      <div class="card">
+        <h3>🏎️ Polish & Detail</h3>
+        <p>Paint polishing & detailing</p>
+        <div class="price">From RM180</div>
+      </div>
+
+      <div class="card">
+        <h3>🛋️ Interior Detailing</h3>
+        <p>Deep interior cleaning</p>
+        <div class="price">From RM150</div>
+      </div>
+
+      <div class="card">
+        <h3>💎 Ceramic Coating</h3>
+        <p>Premium paint protection</p>
+        <div class="price">From RM600</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="container" id="booking">
+
+    <h2 class="section-title">
+      BOOK YOUR APPOINTMENT
+    </h2>
+
+    <div class="booking-box">
+
+      <form id="bookingForm">
+
+        <label for="name">Nama Pelanggan</label>
+        <input
+          type="text"
+          id="name"
+          placeholder="Nama anda"
+          required
+        >
+
+        <label for="phone">Nombor Telefon</label>
+        <input
+          type="tel"
+          id="phone"
+          placeholder="Contoh: 0123456789"
+          required
+        >
+
+        <label for="vehicle">Jenis Kenderaan</label>
+        <select id="vehicle">
+          <option>Sedan / Hatchback</option>
+          <option>SUV / MPV</option>
+          <option>Van / Pickup</option>
+        </select>
+
+        <label for="plate">Nombor Plat</label>
+        <input
+          type="text"
+          id="plate"
+          placeholder="Contoh: ABC1234"
+          required
+        >
+
+        <label for="service">Pilih Servis</label>
+        <select id="service">
+          <option>Basic Wash</option>
+          <option>Wash + Vacuum</option>
+          <option>Wash + Wax</option>
+          <option>Polish & Detail</option>
+          <option>Interior Detailing</option>
+          <option>Ceramic Coating</option>
+        </select>
+
+        <label for="date">Tarikh Booking</label>
+        <input
+          type="date"
+          id="date"
+          required
+        >
+
+        <label for="time">Masa Booking</label>
+        <select id="time">
+          <option>9:00 AM</option>
+          <option>10:00 AM</option>
+          <option>11:00 AM</option>
+          <option>12:00 PM</option>
+          <option>1:00 PM</option>
+          <option>2:00 PM</option>
+          <option>3:00 PM</option>
+          <option>4:00 PM</option>
+          <option>5:00 PM</option>
+        </select>
+
+        <label for="payment">Kaedah Bayaran</label>
+        <select id="payment">
+          <option>Bayar di kedai</option>
+          <option>Mohon deposit online</option>
+        </select>
+
+        <label for="notes">Nota Tambahan</label>
+        <textarea
+          id="notes"
+          placeholder="Nota tambahan (jika ada)"
+        ></textarea>
+
+        <button
+          type="submit"
+          class="btn"
+        >
+          BOOK NOW VIA WHATSAPP 📲
+        </button>
+
+        <p class="note">
+          Tempahan akan dihantar melalui WhatsApp.
+          Sila tunggu pengesahan slot daripada owner.
+        </p>
+
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© SHAH SENTRO AUTO SPA</p>
+    <p>Premium Car Wash & Detailing</p>
+    <p>WhatsApp: 017-223 0180</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    const bookingForm =
+      document.getElementById("bookingForm");
+
+    const dateInput =
+      document.getElementById("date");
+
+    // Tetapkan tarikh minimum kepada hari ini
+    const today = new Date();
+    const year = today.getFullYear();
+    const month = String(
+      today.getMonth() + 1
+    ).padStart(2, "0");
+
+    const day = String(
+      today.getDate()
+    ).padStart(2, "0");
+
+    dateInput.min =
+      `${year}-${month}-${day}`;
+
+    bookingForm.addEventListener(
+      "submit",
+      function(event) {
+
+        event.preventDefault();
+
+        const name =
+          document.getElementById("name").value.trim();
+
+        const phone =
+          document.getElementById("phone").value.trim();
+
+        const vehicle =
+          document.getElementById("vehicle").value;
+
+        const plate =
+          document.getElementById("plate").value.trim();
+
+        const service =
+          document.getElementById("service").value;
+
+        const date =
+          document.getElementById("date").value;
+
+        const time =
+          document.getElementById("time").value;
+
+        const payment =
+          document.getElementById("payment").value;
+
+        const notes =
+          document.getElementById("notes").value.trim();
+
+        const message = [
+          "🚗 *SHAH SENTRO AUTO SPA*",
+          "",
+          "Hi boss! Saya nak booking carwash.",
+          "",
+          "👤 Nama: " + name,
+          "📞 Telefon: " + phone,
+          "🚘 Kereta: " + vehicle,
+          "🔢 Plat: " + plate,
+          "🧼 Servis: " + service,
+          "📅 Tarikh: " + date,
+          "⏰ Masa: " + time,
+          "💳 Bayaran: " + payment,
+          "📝 Nota: " + (notes || "-"),
+          "",
+          "Boleh confirm slot? Thanks!"
+        ].join("\n");
+
+        const whatsappNumber = "60172230180";
+
+        const whatsappURL =
+          "https://wa.me/" +
+          whatsappNumber +
+          "?text=" +
+          encodeURIComponent(message);
+
+        // Buka WhatsApp terus
+        window.location.href = whatsappURL;
+
+      }
+    );
+
+  </script>
+
+</body>
+</html>
